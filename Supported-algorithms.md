@@ -4,7 +4,7 @@ List of supported algorithms
 ============
 Authors: Mariusz Bojarski and Davide Del Testa and Daniel Dworakowski and Bernhard Firner and Beat Flepp and Prasoon Goyal and Lawrence D. Jackel and Mathew Monfort and Urs Muller and Jiakai Zhang and Xin Zhang and Jake Zhao and Karol Zieba
 
-
+Video of the models performance [link](https://youtu.be/vt5fpE0bzS)
 
 ### Pros
 * Fast convergible and easy to train
